@@ -378,19 +378,19 @@ The dashboards help investigate questions such as:
 
 ## 📷 Project Screenshots
 
-### Page 1 -- Daily Coal Inventory Analysis
+### Report 1 -- Daily Coal Inventory Analysis
 
 ![Daily Coal Inventory Analysis](Report_Images/Report_1_Daily_Coal_Inventory_Analysis.png)
 
-### Page 2 -- Daily Coal Movement Analysis
+### Report 2 -- Daily Coal Movement Analysis
 
 ![Daily Coal Movement Analysis](Report_Images/Report_2_Daily_Coal_Movement_Analysis.png)
 
-### Page 3 -- Coal Stock Performance Analysis
+### Report 3 -- Coal Stock Performance Analysis
 
 ![Coal Stock Performance Analysis](Report_Images/Report_3_Coal_Stock_Performance_Analysis.png)
 
-### Page 4 -- Coal Movement Trend Analysis
+### Report 4 -- Coal Movement Trend Analysis
 
 ![Coal Movement Trend Analysis](Report_Images/Report_4_Coal_Movement_Trend_Analysis.png)
 
