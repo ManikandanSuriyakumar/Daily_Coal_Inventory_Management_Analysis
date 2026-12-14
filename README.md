@@ -129,7 +129,7 @@ cleaning and transformation, and the final cleaned dataset.
 
 The Power BI report contains four report pages.
 
-### Page 1 -- Daily Coal Inventory Analysis
+### Report 1 -- Daily Coal Inventory Analysis
 
 **KPI Cards**
 
@@ -152,7 +152,7 @@ The Power BI report contains four report pages.
 | Coal Stock Distribution by Power Station Utility | Tree map | Compares actual coal stock across power-station utilities. |
 ---
 
-### Page 2 -- Daily Coal Movement Analysis
+### Report 2 -- Daily Coal Movement Analysis
 
 **KPI Cards**
 
@@ -175,7 +175,7 @@ The Power BI report contains four report pages.
 | Coal Receipts by Transport Mode | Bar chart | Compares coal movement across transport modes. |
 ---
 
-### Page 3 -- Coal Stock Performance Analysis
+### Report 3 -- Coal Stock Performance Analysis
 
 **KPI Cards**
 
@@ -196,7 +196,7 @@ The Power BI report contains four report pages.
 | Power Station Utility Distribution by State | Map | Displays the distribution of power-station utilities across states. |
 ---
 
-### Page 4 -- Coal Movement Trend Analysis
+### Report 4 -- Coal Movement Trend Analysis
 
 **KPI Cards**
 
