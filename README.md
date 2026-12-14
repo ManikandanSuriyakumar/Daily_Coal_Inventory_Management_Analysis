@@ -354,10 +354,10 @@ The dashboards help investigate questions such as:
  ┣ 📂 Raw_Dataset
  ┃ ┗ 📄 Daily_Coal_Inventory_Raw_Dataset.xlsx
  ┣ 📂 Report_Images
- ┃ ┗ 📄 Report_1 - Daily_Coal_Inventory_Analysis.png
- ┃ ┗ 📄 Report_2 - Daily_Coal_Movement_Analysis.png
- ┃ ┗ 📄 Report_3 - Coal_Stock_Performance_Analysis.png
- ┃ ┗ 📄 Report_4 - Coal_Movement_Trend_Analysis.png
+ ┃ ┗ 📄 Report_1_Daily_Coal_Inventory_Analysis.png
+ ┃ ┗ 📄 Report_2_Daily_Coal_Movement_Analysis.png
+ ┃ ┗ 📄 Report_3_Coal_Stock_Performance_Analysis.png
+ ┃ ┗ 📄 Report_4_Coal_Movement_Trend_Analysis.png
  ┣ 📂 Screenshots
  ┃ ┗	📂 Excel_Data_Cleaning
  ┃   ┗ 📄 Calculated_Actual_Opening_Stock_Column.png
